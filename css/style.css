@@ -1,0 +1,178 @@
+body {
+    margin: 0;
+    font-family: Arial;
+}
+
+p {
+    margin: 0;
+}
+
+.heder nav {
+    max-width: 440px;
+    width: 100%;
+}
+
+.wrapper {
+    margin: auto;
+    padding: 0 10px;
+    max-width: 1000px;
+}
+
+.main {
+    background: url(../img/big-ball.png)no-repeat right bottom, radial-gradient(circle at center, #34619d 0%, #34619d 1%, #1d3b6e 100%);
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 27px;
+
+
+}
+
+/* 
+.logo svg {
+    fill: green;
+
+} */
+.phone {
+    display: flex;
+    align-items: center;
+
+
+}
+
+.above-title {
+    margin: 0;
+    margin-bottom: 10px;
+
+}
+
+.main-info {
+    padding: 125px 0 130px;
+}
+
+.menu ul {
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    margin: 0;
+    padding-left: 0;
+    background-color: rgba(172, 172, 170, 0.3);
+    padding: 12.5px 15px;
+    border-radius: 20px;
+
+}
+
+.menu a {
+    font-size: 14px;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+}
+
+.phone a {
+    font-size: 16px;
+    color: #fff;
+    text-decoration: none;
+    padding-left: 10px;
+
+}
+
+.main-info p {
+    margin: 0;
+}
+
+p.above-title {
+    margin-bottom: 7px;
+}
+
+
+
+.main-info i {
+    font-size: 16px;
+    color: #fff;
+    flex-direction: row-reverse;
+    justify-content: space-between;
+}
+
+.main-info h1 {
+
+    font-size: 48px;
+    text-transform: uppercase;
+    color: #fff;
+    margin: 0;
+    margin-bottom: 25px;
+
+}
+
+
+
+.main-info a {
+    padding: 21.5px 42px;
+    font-size: 18px;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: #f4d633;
+    font-weight: bold;
+    border-radius: 35px;
+    border: 3px solid #f4d633;
+    display: inline-block;
+    box-sizing: border-box;
+    margin-bottom: 32px;
+}
+
+.main-info span {
+    font-size: 20px;
+    color: #fff;
+    font-weight: bold;
+}
+
+.footer {
+    background-color: #f4d633;
+}
+
+.footer-wrap {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer p {
+    margin: 0;
+}
+
+.schedule {
+    font-size: 16px;
+    color: #1e3c6f;
+    font-weight: bold;
+
+}
+
+.footer-logo p {
+    font-size: 12px;
+    color: #204075;
+    text-align: right;
+}
+
+.apps ul {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding-left: 0;
+
+
+}
+
+.first {
+    margin-bottom: 8px;
+}
+
+p.subtitle {
+    font-size: 30px;
+    color: #fff;
+    margin-bottom: 20px;
+
+}
